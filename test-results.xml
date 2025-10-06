@@ -1,0 +1,14 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="29.159079">
+<testsuite name="loginPom.spec.js" timestamp="2025-09-12T08:46:04.080Z" hostname="chromium" tests="1" failures="0" skipped="0" time="20.985" errors="0">
+<testcase name="  Login with OrangeHRM" classname="loginPom.spec.js" time="20.985">
+</testcase>
+</testsuite>
+<testsuite name="loginPom.spec.js" timestamp="2025-09-12T08:46:04.080Z" hostname="firefox" tests="1" failures="0" skipped="0" time="15.191" errors="0">
+<testcase name="  Login with OrangeHRM" classname="loginPom.spec.js" time="15.191">
+</testcase>
+</testsuite>
+<testsuite name="loginPom.spec.js" timestamp="2025-09-12T08:46:04.080Z" hostname="webkit" tests="1" failures="0" skipped="0" time="26.703" errors="0">
+<testcase name="  Login with OrangeHRM" classname="loginPom.spec.js" time="26.703">
+</testcase>
+</testsuite>
+</testsuites>
